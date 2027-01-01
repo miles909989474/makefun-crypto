@@ -1,0 +1,11 @@
+{
+  "name": "crypto-harbor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "test": "node --test *.test.mjs"
+  }
+}
